@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#09090b">
 <meta name="description" content="Un thriller tecnológico de Javier Bardón.">
-<link rel="canonical" href="https://easylandx.github.io/web/weaptic/">
-<link rel="manifest" href="/web/weaptic/weap.webmanifest">
-<link rel="icon" type="image/png" sizes="32x32" href="/web/weaptic/favicon-32.png">
-<link rel="icon" type="image/svg+xml" href="/web/weaptic/bardon-icon.svg">
-<link rel="apple-touch-icon" sizes="180x180" href="/web/weaptic/apple-touch-icon.png">
+<link rel="canonical" href="https://javierbardon.github.io/">
+<link rel="manifest" href="/weap.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="/bardon-icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Javier Bardón · WEAPTIC">
 <meta property="og:title" content="WEAPTIC · El arma invisible — Javier Bardón">
 <meta property="og:description" content="Un thriller tecnológico de Javier Bardón.">
-<meta property="og:url" content="https://easylandx.github.io/web/weaptic/">
-<meta property="og:image" content="https://easylandx.github.io/web/weaptic/og.jpg?v=6">
-<meta property="og:image:secure_url" content="https://easylandx.github.io/web/weaptic/og.jpg?v=6">
+<meta property="og:url" content="https://javierbardon.github.io/">
+<meta property="og:image" content="https://javierbardon.github.io/og.jpg?v=6">
+<meta property="og:image:secure_url" content="https://javierbardon.github.io/og.jpg?v=6">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="WEAPTIC · El arma invisible — Javier Bardón">
 <meta name="twitter:description" content="Un thriller tecnológico de Javier Bardón.">
-<meta name="twitter:image" content="https://easylandx.github.io/web/weaptic/og.jpg?v=6">
+<meta name="twitter:image" content="https://javierbardon.github.io/og.jpg?v=6">
 <title>WEAPTIC · El arma invisible — Javier Bardón</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
@@ -248,7 +248,7 @@ function tab(t){
 m.querySelectorAll('.im-tabs button').forEach(function(b){b.addEventListener('click',function(){tab(b.dataset.tab)})});
 })();
 (function(){
-var URL_WEB='https://easylandx.github.io/web/weaptic/';
+var URL_WEB='https://javierbardon.github.io/';
 var MSG='Hay secretos que nunca debieron salir a la luz.\n\nWeapTic. El arma invisible, el thriller tecnológico de Javier Bardón. Una gran idea de regalo:\n'+URL_WEB;
 document.querySelectorAll('.js-share').forEach(function(b){b.addEventListener('click',function(){var q='text='+encodeURIComponent(MSG);var mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);if(mob){location.href='whatsapp://send?'+q}else{var u='https://web.whatsapp.com/send?'+q;var w=window.open(u,'_blank');if(!w)location.href=u}})});
 var bar=document.getElementById('buybar');if(!bar||!('IntersectionObserver' in window))return;
@@ -262,7 +262,7 @@ upd();
 })();
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/web/weaptic/weap-sw.js', { scope: '/web/weaptic/' }).catch(() => {});
+    navigator.serviceWorker.register('/weap-sw.js', { scope: '/' }).catch(() => {});
   });
 }
 </script>
